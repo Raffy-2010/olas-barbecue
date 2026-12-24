@@ -1724,7 +1724,7 @@ section {
         padding: 22px 18px;
     }
 
-    #checkoutForm input,
+    #checkoutForm input:not([type="radio"]),
     #checkoutForm select,
     #checkoutForm textarea {
         width: 100%;
@@ -1734,15 +1734,29 @@ section {
         box-sizing: border-box;
     }
 
+    #checkoutForm input[type="radio"] {
+        width: auto;
+        padding: 0;
+        margin: 0;
+        flex: 0 0 auto;
+    }
+
+    .fulfilment-options {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .fulfilment-options label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
     #checkoutForm .checkout-button {
         width: 100%;
         min-height: 52px;
         font-size: 13px;
-    }
-
-    .fulfilment-options {
-        gap: 15px;
-        flex-wrap: wrap;
     }
 
 }
